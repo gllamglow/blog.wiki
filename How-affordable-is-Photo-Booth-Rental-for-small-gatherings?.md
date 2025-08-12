@@ -1,4 +1,4 @@
-![photo booth company in Ridge Manor](https://cdn0.hitched.co.uk/article/9759/original/1280/jpg/139579-360.jpeg)
+![alt](https://cdn0.hitched.co.uk/article/9759/original/1280/jpg/139579-360.jpeg)
 Planning a small gathering is often about balancing fun with practicality. Whether it’s a birthday, an anniversary, or a family reunion, people want memorable moments without stretching their budget too thin. That’s where the idea of a photo booth rental comes in. Many wonder if it’s worth the cost for intimate events, and the good news is that it often can be. In fact, a [photo booth company in Ridge Manor](https://gllamglow.com/) might offer packages that make it surprisingly budget-friendly, even for smaller guest lists.
 
 ## Why Photo Booths Fit Small Events Perfectly
